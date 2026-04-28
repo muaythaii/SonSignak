@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c7r3gsad3kwdp"]
+
+[ext_resource type="PackedScene" uid="uid://dou5t6icwdpvq" path="res://Scenes/Player/player.tscn" id="1_yp2ti"]
+[ext_resource type="PackedScene" uid="uid://rd3m8a60jl63" path="res://Scenes/Enemies/base_enemy.tscn" id="2_3rhlx"]
+
+[node name="World" type="Node2D" unique_id=68507770]
+
+[node name="Player" parent="." unique_id=752610628 instance=ExtResource("1_yp2ti")]
+position = Vector2(323, 343)
+
+[node name="BaseEnemy" parent="." unique_id=419799291 instance=ExtResource("2_3rhlx")]
+position = Vector2(1252, 678)
+
+[node name="BaseEnemy2" parent="." unique_id=918080561 instance=ExtResource("2_3rhlx")]
+position = Vector2(767, 43)
+
+[node name="BaseEnemy3" parent="." unique_id=635262651 instance=ExtResource("2_3rhlx")]
+position = Vector2(921, 356)

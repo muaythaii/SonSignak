@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://rd3m8a60jl63"]
+
+[ext_resource type="Script" uid="uid://ddrrhxqmoehpg" path="res://Scenes/Enemies/base_enemy.gd" id="1_b3u8b"]
+[ext_resource type="Texture2D" uid="uid://iqui7jjmow6u" path="res://Assets/Graphics/kirmizi.svg" id="1_hkymu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b3u8b"]
+size = Vector2(130, 129)
+
+[node name="BaseEnemy" type="CharacterBody2D" unique_id=419799291 groups=["enemies"]]
+collision_layer = 4
+collision_mask = 11
+script = ExtResource("1_b3u8b")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1669735120]
+modulate = Color(1, 0.18039216, 0.16862746, 1)
+texture = ExtResource("1_hkymu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=341737160]
+position = Vector2(1, 0.5)
+shape = SubResource("RectangleShape2D_b3u8b")
